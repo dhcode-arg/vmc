@@ -1,6 +1,6 @@
 {
- "actualizado": "2026-11-28 07:51 UTC",
- "dias": 19,
+ "actualizado": "2026-11-29 07:29 UTC",
+ "dias": 20,
  "desde": "2026-11-10",
  "motor": "1.4",
  "criterio": {
@@ -15,7 +15,7 @@
   "ganadas": 44,
   "perdidas": 31,
   "vencidas": 0,
-  "abiertas": 18,
+  "abiertas": 23,
   "ambiguas": 0,
   "acierto": 58.7,
   "ic95": [
@@ -41,21 +41,21 @@
   "muestraSuficiente": false
  },
  "plan": {
-  "resueltas": 19,
-  "ganadas": 6,
+  "resueltas": 20,
+  "ganadas": 7,
   "perdidas": 13,
   "vencidas": 0,
   "abiertas": 20,
   "ambiguas": 1,
-  "acierto": 31.6,
+  "acierto": 35,
   "ic95": [
-   15.4,
-   54
+   18.1,
+   56.7
   ],
-  "equilibrio": 32.1,
-  "muestraSuficiente": false,
-  "Rpromedio": -0.16,
-  "noEntro": 54
+  "equilibrio": 31.9,
+  "muestraSuficiente": true,
+  "Rpromedio": -0.05,
+  "noEntro": 58
  },
  "porCoin": {
   "BTC": {
@@ -63,7 +63,7 @@
    "ganadas": 11,
    "perdidas": 2,
    "vencidas": 0,
-   "abiertas": 6,
+   "abiertas": 7,
    "ambiguas": 0,
    "acierto": 84.6,
    "ic95": [
@@ -78,7 +78,7 @@
    "ganadas": 11,
    "perdidas": 4,
    "vencidas": 0,
-   "abiertas": 4,
+   "abiertas": 5,
    "ambiguas": 0,
    "acierto": 73.3,
    "ic95": [
@@ -93,7 +93,7 @@
    "ganadas": 9,
    "perdidas": 6,
    "vencidas": 0,
-   "abiertas": 4,
+   "abiertas": 5,
    "ambiguas": 0,
    "acierto": 60,
    "ic95": [
@@ -108,7 +108,7 @@
    "ganadas": 5,
    "perdidas": 12,
    "vencidas": 0,
-   "abiertas": 2,
+   "abiertas": 3,
    "ambiguas": 0,
    "acierto": 29.4,
    "ic95": [
@@ -123,7 +123,7 @@
    "ganadas": 7,
    "perdidas": 6,
    "vencidas": 0,
-   "abiertas": 1,
+   "abiertas": 2,
    "ambiguas": 0,
    "acierto": 53.8,
    "ic95": [
