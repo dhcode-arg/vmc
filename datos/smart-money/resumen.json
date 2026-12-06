@@ -1,6 +1,6 @@
 {
- "actualizado": "2026-12-05 07:50 UTC",
- "dias": 25,
+ "actualizado": "2026-12-06 07:37 UTC",
+ "dias": 26,
  "desde": "2026-11-10",
  "motor": "1.4",
  "criterio": {
@@ -11,15 +11,15 @@
   "minMuestra": 20
  },
  "direccionalTodas": {
-  "resueltas": 119,
-  "ganadas": 76,
-  "perdidas": 43,
+  "resueltas": 122,
+  "ganadas": 78,
+  "perdidas": 44,
   "vencidas": 0,
-  "abiertas": 4,
+  "abiertas": 6,
   "ambiguas": 1,
   "acierto": 63.9,
   "ic95": [
-   54.9,
+   55.1,
    71.9
   ],
   "equilibrio": 42.9,
@@ -30,7 +30,7 @@
   "ganadas": 6,
   "perdidas": 7,
   "vencidas": 0,
-  "abiertas": 0,
+  "abiertas": 1,
   "ambiguas": 0,
   "acierto": 46.2,
   "ic95": [
@@ -41,49 +41,49 @@
   "muestraSuficiente": false
  },
  "plan": {
-  "resueltas": 33,
-  "ganadas": 8,
-  "perdidas": 25,
+  "resueltas": 35,
+  "ganadas": 7,
+  "perdidas": 28,
   "vencidas": 0,
   "abiertas": 10,
-  "ambiguas": 1,
-  "acierto": 24.2,
+  "ambiguas": 2,
+  "acierto": 20,
   "ic95": [
-   12.8,
-   41
+   10,
+   35.9
   ],
-  "equilibrio": 31.1,
+  "equilibrio": 31.3,
   "muestraSuficiente": true,
-  "Rpromedio": -0.35,
-  "noEntro": 80
+  "Rpromedio": -0.46,
+  "noEntro": 83
  },
  "porCoin": {
   "BTC": {
-   "resueltas": 24,
-   "ganadas": 22,
+   "resueltas": 25,
+   "ganadas": 23,
    "perdidas": 2,
    "vencidas": 0,
    "abiertas": 1,
    "ambiguas": 0,
-   "acierto": 91.7,
+   "acierto": 92,
    "ic95": [
-    74.2,
-    97.7
+    75,
+    97.8
    ],
    "equilibrio": 42.9,
    "muestraSuficiente": true
   },
   "ETH": {
-   "resueltas": 24,
-   "ganadas": 20,
+   "resueltas": 25,
+   "ganadas": 21,
    "perdidas": 4,
    "vencidas": 0,
    "abiertas": 1,
    "ambiguas": 0,
-   "acierto": 83.3,
+   "acierto": 84,
    "ic95": [
-    64.1,
-    93.3
+    65.3,
+    93.6
    ],
    "equilibrio": 42.9,
    "muestraSuficiente": true
@@ -93,7 +93,7 @@
    "ganadas": 18,
    "perdidas": 6,
    "vencidas": 0,
-   "abiertas": 1,
+   "abiertas": 2,
    "ambiguas": 0,
    "acierto": 75,
    "ic95": [
@@ -104,16 +104,16 @@
    "muestraSuficiente": true
   },
   "HYPE": {
-   "resueltas": 24,
+   "resueltas": 25,
    "ganadas": 8,
-   "perdidas": 16,
+   "perdidas": 17,
    "vencidas": 0,
    "abiertas": 1,
    "ambiguas": 0,
-   "acierto": 33.3,
+   "acierto": 32,
    "ic95": [
-    18,
-    53.3
+    17.2,
+    51.6
    ],
    "equilibrio": 42.9,
    "muestraSuficiente": true
@@ -123,7 +123,7 @@
    "ganadas": 7,
    "perdidas": 13,
    "vencidas": 0,
-   "abiertas": 0,
+   "abiertas": 1,
    "ambiguas": 1,
    "acierto": 35,
    "ic95": [
