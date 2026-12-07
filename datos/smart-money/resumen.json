@@ -1,6 +1,6 @@
 {
- "actualizado": "2026-12-06 07:37 UTC",
- "dias": 26,
+ "actualizado": "2026-12-07 08:16 UTC",
+ "dias": 27,
  "desde": "2026-11-10",
  "motor": "1.4",
  "criterio": {
@@ -11,16 +11,16 @@
   "minMuestra": 20
  },
  "direccionalTodas": {
-  "resueltas": 122,
+  "resueltas": 126,
   "ganadas": 78,
-  "perdidas": 44,
+  "perdidas": 48,
   "vencidas": 0,
-  "abiertas": 6,
+  "abiertas": 7,
   "ambiguas": 1,
-  "acierto": 63.9,
+  "acierto": 61.9,
   "ic95": [
-   55.1,
-   71.9
+   53.2,
+   69.9
   ],
   "equilibrio": 42.9,
   "muestraSuficiente": true
@@ -45,7 +45,7 @@
   "ganadas": 7,
   "perdidas": 28,
   "vencidas": 0,
-  "abiertas": 10,
+  "abiertas": 15,
   "ambiguas": 2,
   "acierto": 20,
   "ic95": [
@@ -59,46 +59,46 @@
  },
  "porCoin": {
   "BTC": {
-   "resueltas": 25,
+   "resueltas": 26,
    "ganadas": 23,
-   "perdidas": 2,
+   "perdidas": 3,
    "vencidas": 0,
    "abiertas": 1,
    "ambiguas": 0,
-   "acierto": 92,
+   "acierto": 88.5,
    "ic95": [
-    75,
-    97.8
+    71,
+    96
    ],
    "equilibrio": 42.9,
    "muestraSuficiente": true
   },
   "ETH": {
-   "resueltas": 25,
+   "resueltas": 26,
    "ganadas": 21,
-   "perdidas": 4,
+   "perdidas": 5,
    "vencidas": 0,
    "abiertas": 1,
    "ambiguas": 0,
-   "acierto": 84,
+   "acierto": 80.8,
    "ic95": [
-    65.3,
-    93.6
+    62.1,
+    91.5
    ],
    "equilibrio": 42.9,
    "muestraSuficiente": true
   },
   "SOL": {
-   "resueltas": 24,
+   "resueltas": 26,
    "ganadas": 18,
-   "perdidas": 6,
+   "perdidas": 8,
    "vencidas": 0,
-   "abiertas": 2,
+   "abiertas": 1,
    "ambiguas": 0,
-   "acierto": 75,
+   "acierto": 69.2,
    "ic95": [
-    55.1,
-    88
+    50,
+    83.5
    ],
    "equilibrio": 42.9,
    "muestraSuficiente": true
@@ -108,7 +108,7 @@
    "ganadas": 8,
    "perdidas": 17,
    "vencidas": 0,
-   "abiertas": 1,
+   "abiertas": 2,
    "ambiguas": 0,
    "acierto": 32,
    "ic95": [
@@ -123,7 +123,7 @@
    "ganadas": 7,
    "perdidas": 13,
    "vencidas": 0,
-   "abiertas": 1,
+   "abiertas": 2,
    "ambiguas": 1,
    "acierto": 35,
    "ic95": [
