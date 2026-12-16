@@ -1,14 +1,14 @@
 # Smart Money · track record
 
-Actualizado 2026-12-15 19:34 UTC · 35 días registrados (desde 2026-11-10) · motor v1.4
+Actualizado 2026-12-16 11:45 UTC · 36 días registrados (desde 2026-11-10) · motor v1.4
 
 Criterio: objetivo +8 %, stop −6 %, 30 velas diarias. Si objetivo y stop caen en la misma vela, cuenta como pérdida.
 
 | Medición | Resueltas | Acierto | Rango probable (95 %) | Necesario para no perder | Abiertas | Muestra suficiente |
 |---|---|---|---|---|---|---|
-| Dirección sugerida, todos los días | 155 | 62.6 % | 54.7 – 69.8 % | 42.9 % | 16 | sí |
+| Dirección sugerida, todos los días | 155 | 62.6 % | 54.7 – 69.8 % | 42.9 % | 20 | sí |
 | Dirección sugerida, solo cuando cambia | 14 | 50 % | 26.8 – 73.2 % | 42.9 % | 2 | no (mín. 20) |
-| Plan exacto (entrada → TP1 o stop) | 39 | 28.2 % | 16.5 – 43.8 % | 31.8 % | 19 | sí |
+| Plan exacto (entrada → TP1 o stop) | 39 | 28.2 % | 16.5 – 43.8 % | 31.9 % | 18 | sí |
 
 ## Por activo (dirección, todos los días)
 
