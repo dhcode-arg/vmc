@@ -1,6 +1,6 @@
 {
- "actualizado": "2026-12-16 11:45 UTC",
- "dias": 36,
+ "actualizado": "2026-12-17 05:54 UTC",
+ "dias": 37,
  "desde": "2026-11-10",
  "motor": "1.4",
  "criterio": {
@@ -11,31 +11,31 @@
   "minMuestra": 20
  },
  "direccionalTodas": {
-  "resueltas": 155,
-  "ganadas": 97,
+  "resueltas": 164,
+  "ganadas": 106,
   "perdidas": 58,
   "vencidas": 0,
-  "abiertas": 20,
+  "abiertas": 15,
   "ambiguas": 1,
-  "acierto": 62.6,
+  "acierto": 64.6,
   "ic95": [
-   54.7,
-   69.8
+   57.1,
+   71.5
   ],
   "equilibrio": 42.9,
   "muestraSuficiente": true
  },
  "direccionalNuevas": {
-  "resueltas": 14,
-  "ganadas": 7,
+  "resueltas": 15,
+  "ganadas": 8,
   "perdidas": 7,
   "vencidas": 0,
-  "abiertas": 2,
+  "abiertas": 1,
   "ambiguas": 0,
-  "acierto": 50,
+  "acierto": 53.3,
   "ic95": [
-   26.8,
-   73.2
+   30.1,
+   75.2
   ],
   "equilibrio": 42.9,
   "muestraSuficiente": false
@@ -45,7 +45,7 @@
   "ganadas": 11,
   "perdidas": 28,
   "vencidas": 0,
-  "abiertas": 18,
+  "abiertas": 17,
   "ambiguas": 2,
   "acierto": 28.2,
   "ic95": [
@@ -55,65 +55,65 @@
   "equilibrio": 31.9,
   "muestraSuficiente": true,
   "Rpromedio": -0.17,
-  "noEntro": 118
+  "noEntro": 123
  },
  "porCoin": {
   "BTC": {
-   "resueltas": 33,
-   "ganadas": 27,
+   "resueltas": 34,
+   "ganadas": 28,
    "perdidas": 6,
    "vencidas": 0,
    "abiertas": 3,
    "ambiguas": 0,
-   "acierto": 81.8,
+   "acierto": 82.4,
    "ic95": [
-    65.6,
-    91.4
+    66.5,
+    91.7
    ],
    "equilibrio": 42.9,
    "muestraSuficiente": true
   },
   "ETH": {
-   "resueltas": 32,
-   "ganadas": 25,
+   "resueltas": 34,
+   "ganadas": 27,
    "perdidas": 7,
    "vencidas": 0,
-   "abiertas": 4,
+   "abiertas": 3,
    "ambiguas": 0,
-   "acierto": 78.1,
+   "acierto": 79.4,
    "ic95": [
-    61.2,
-    89
+    63.2,
+    89.7
    ],
    "equilibrio": 42.9,
    "muestraSuficiente": true
   },
   "SOL": {
-   "resueltas": 30,
-   "ganadas": 22,
+   "resueltas": 32,
+   "ganadas": 24,
    "perdidas": 8,
    "vencidas": 0,
-   "abiertas": 5,
+   "abiertas": 4,
    "ambiguas": 0,
-   "acierto": 73.3,
+   "acierto": 75,
    "ic95": [
-    55.6,
-    85.8
+    57.9,
+    86.7
    ],
    "equilibrio": 42.9,
    "muestraSuficiente": true
   },
   "HYPE": {
-   "resueltas": 32,
-   "ganadas": 11,
+   "resueltas": 34,
+   "ganadas": 13,
    "perdidas": 21,
    "vencidas": 0,
-   "abiertas": 4,
+   "abiertas": 3,
    "ambiguas": 0,
-   "acierto": 34.4,
+   "acierto": 38.2,
    "ic95": [
-    20.4,
-    51.7
+    23.9,
+    55
    ],
    "equilibrio": 42.9,
    "muestraSuficiente": true
@@ -149,16 +149,16 @@
    "muestraSuficiente": false
   },
   "XRP": {
-   "resueltas": 0,
-   "ganadas": 0,
+   "resueltas": 2,
+   "ganadas": 2,
    "perdidas": 0,
    "vencidas": 0,
-   "abiertas": 4,
+   "abiertas": 2,
    "ambiguas": 0,
-   "acierto": null,
+   "acierto": 100,
    "ic95": [
-    null,
-    null
+    34.2,
+    100
    ],
    "equilibrio": 42.9,
    "muestraSuficiente": false
