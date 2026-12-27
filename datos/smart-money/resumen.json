@@ -1,6 +1,6 @@
 {
- "actualizado": "2026-12-26 05:55 UTC",
- "dias": 46,
+ "actualizado": "2026-12-27 05:48 UTC",
+ "dias": 47,
  "desde": "2026-11-10",
  "motor": "1.4",
  "criterio": {
@@ -15,7 +15,7 @@
   "ganadas": 111,
   "perdidas": 87,
   "vencidas": 0,
-  "abiertas": 18,
+  "abiertas": 21,
   "ambiguas": 2,
   "acierto": 56.1,
   "ic95": [
@@ -45,7 +45,7 @@
   "ganadas": 11,
   "perdidas": 31,
   "vencidas": 0,
-  "abiertas": 17,
+  "abiertas": 16,
   "ambiguas": 2,
   "acierto": 26.2,
   "ic95": [
@@ -55,7 +55,7 @@
   "equilibrio": 31.7,
   "muestraSuficiente": true,
   "Rpromedio": -0.23,
-  "noEntro": 157
+  "noEntro": 161
  },
  "porCoin": {
   "BTC": {
@@ -63,7 +63,7 @@
    "ganadas": 28,
    "perdidas": 16,
    "vencidas": 0,
-   "abiertas": 2,
+   "abiertas": 3,
    "ambiguas": 0,
    "acierto": 63.6,
    "ic95": [
@@ -78,7 +78,7 @@
    "ganadas": 27,
    "perdidas": 14,
    "vencidas": 0,
-   "abiertas": 5,
+   "abiertas": 6,
    "ambiguas": 0,
    "acierto": 65.9,
    "ic95": [
@@ -93,7 +93,7 @@
    "ganadas": 24,
    "perdidas": 16,
    "vencidas": 0,
-   "abiertas": 5,
+   "abiertas": 6,
    "ambiguas": 0,
    "acierto": 60,
    "ic95": [
