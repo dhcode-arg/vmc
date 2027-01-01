@@ -1,14 +1,14 @@
 # Smart Money · track record
 
-Actualizado 2026-12-31 06:25 UTC · 51 días registrados (desde 2026-11-10) · motor v1.4
+Actualizado 2027-01-01 06:57 UTC · 52 días registrados (desde 2026-11-10) · motor v1.4
 
 Criterio: objetivo +8 %, stop −6 %, 30 velas diarias. Si objetivo y stop caen en la misma vela, cuenta como pérdida.
 
 | Medición | Resueltas | Acierto | Rango probable (95 %) | Necesario para no perder | Abiertas | Muestra suficiente |
 |---|---|---|---|---|---|---|
-| Dirección sugerida, todos los días | 211 | 54 % | 47.3 – 60.6 % | 42.9 % | 24 | sí |
-| Dirección sugerida, solo cuando cambia | 22 | 45.5 % | 26.9 – 65.3 % | 42.9 % | 3 | sí |
-| Plan exacto (entrada → TP1 o stop) | 45 | 28.9 % | 17.7 – 43.4 % | 31.9 % | 19 | sí |
+| Dirección sugerida, todos los días | 218 | 54.1 % | 47.5 – 60.6 % | 42.9 % | 21 | sí |
+| Dirección sugerida, solo cuando cambia | 23 | 47.8 % | 29.2 – 67 % | 42.9 % | 2 | sí |
+| Plan exacto (entrada → TP1 o stop) | 45 | 28.9 % | 17.7 – 43.4 % | 31.9 % | 21 | sí |
 
 ## Por activo (dirección, todos los días)
 
@@ -16,8 +16,8 @@ Criterio: objetivo +8 %, stop −6 %, 30 velas diarias. Si objetivo y stop caen 
 |---|---|---|---|
 | BTC | 46 | 60.9 % | 46.5 – 73.6 % |
 | ETH | 46 | 58.7 % | 44.3 – 71.7 % |
-| SOL | 41 | 58.5 % | 43.4 – 72.2 % |
-| HYPE | 39 | 46.2 % | 31.6 – 61.4 % |
+| SOL | 44 | 54.5 % | 40.1 – 68.3 % |
+| HYPE | 43 | 51.2 % | 36.8 – 65.4 % |
 | ZEC | 31 | 41.9 % | 26.4 – 59.2 % |
 | NEAR | 4 | 50 % | 15 – 85 % |
 | XRP | 4 | 50 % | 15 – 85 % |
